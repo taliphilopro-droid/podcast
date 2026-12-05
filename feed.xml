@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>Tali Philo</title><link>https://taliphilopro-droid.github.io/podcast</link><language>fr</language><description>Français et philo en prépa et au bac : questions, réponses et conseils de Tali.</description>
+<itunes:author>Tali Philo</itunes:author><itunes:owner><itunes:name>Tali Philo</itunes:name><itunes:email>tali.philo.pro@gmail.com</itunes:email></itunes:owner><itunes:image href="https://taliphilopro-droid.github.io/podcast/pochette.jpg"/>
+<itunes:category text="Education"/><itunes:explicit>false</itunes:explicit>
+
+</channel></rss>
